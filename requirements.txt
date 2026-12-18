@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+networkx
+torch
+open_clip_torch
+Pillow
+vaderSentiment
+requests
+matplotlib

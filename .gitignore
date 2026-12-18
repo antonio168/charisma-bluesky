@@ -1,0 +1,9 @@
+# Raw collection data contain account identifiers: never commit
+data/
+data_internal/
+*.npy
+avatars/
+__pycache__/
+*.pyc
+.env
+desktop.ini

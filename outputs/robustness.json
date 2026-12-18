@@ -1,0 +1,39 @@
+{
+ "eae_vs_eae_likes": 0.994139713367354,
+ "main": {
+  "n": 2795,
+  "rho_followers_raw": 0.7202601235466494,
+  "rho_eae_peer": 0.039523597060075195,
+  "rho_raw_peer": 0.230747560526732,
+  "rho_followers_peer": 0.39942874925828614,
+  "retest_eae": 0.8260059633736264,
+  "retest_raw": 0.935462195954948
+ },
+ "min20posts": {
+  "n": 2453,
+  "rho_followers_raw": 0.733359465386656,
+  "rho_eae_peer": 0.038104713697297815,
+  "rho_raw_peer": 0.2238269572262537,
+  "rho_followers_peer": 0.3883650472158209,
+  "retest_eae": 0.8457734973129271,
+  "retest_raw": 0.9460690272597556
+ },
+ "individual_avatars": {
+  "n": 2215,
+  "rho_followers_raw": 0.7207300234045866,
+  "rho_eae_peer": 0.039738962695574795,
+  "rho_raw_peer": 0.23942708319794015,
+  "rho_followers_peer": 0.40789026812613544,
+  "retest_eae": 0.8168975084760262,
+  "retest_raw": 0.9345983305950005
+ },
+ "non_verified": {
+  "n": 2498,
+  "rho_followers_raw": 0.6917340213737592,
+  "rho_eae_peer": 0.029850287226861606,
+  "rho_raw_peer": 0.19909803612867946,
+  "rho_followers_peer": 0.3696321404172276,
+  "retest_eae": 0.815392924560509,
+  "retest_raw": 0.9268072546698032
+ }
+}
